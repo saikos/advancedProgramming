@@ -1,0 +1,4 @@
+dependencies {
+    // 'api': code that uses the runtime also sees @Retry.
+    api project(':annotations')
+}

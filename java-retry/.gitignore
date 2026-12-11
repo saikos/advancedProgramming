@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+.kotlin/
+
+# Compiled output outside Gradle (e.g. plain javac, IDE builds)
+out/
+bin/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/
+nbbuild/
+nbdist/
+
+# Logs and crash dumps
+*.log
+hs_err_pid*
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Note: gradle/wrapper/gradle-wrapper.jar must stay in the repository.

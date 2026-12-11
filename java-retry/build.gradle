@@ -1,0 +1,32 @@
+// Settings shared by all four modules.
+subprojects {
+    apply plugin: 'java-library'
+
+    group = 'gr.uoa.di'
+    version = '1.0'
+
+    repositories {
+        mavenCentral()
+    }
+
+    // Compile for Java 21 with whichever JDK (21 or later) runs Gradle.
+    tasks.withType(JavaCompile).configureEach {
+        options.release = 21
+        options.encoding = 'UTF-8'
+        options.compilerArgs += ['-Xlint:all', '-Xlint:-processing']
+    }
+
+    dependencies {
+        testImplementation platform('org.junit:junit-bom:5.11.4')
+        testImplementation 'org.junit.jupiter:junit-jupiter'
+        testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    }
+
+    tasks.withType(Test).configureEach {
+        useJUnitPlatform()
+        testLogging {
+            events 'passed', 'skipped', 'failed'
+            exceptionFormat = 'full'
+        }
+    }
+}

@@ -1,0 +1,6 @@
+rootProject.name = 'retry'
+
+include 'annotations'   // the @Retry annotation
+include 'processor'     // Part A: compile-time validation
+include 'runtime'       // Part B: dynamic-proxy runtime layer
+include 'examples'      // a small service showing @Retry and its limits

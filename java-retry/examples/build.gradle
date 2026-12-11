@@ -1,0 +1,15 @@
+plugins {
+    id 'application'
+}
+
+dependencies {
+    implementation project(':runtime')
+
+    // Runs the processor while compiling this module, so its
+    // warnings and errors appear in the build output.
+    annotationProcessor project(':processor')
+}
+
+application {
+    mainClass = 'gr.uoa.di.retry.examples.Main'
+}

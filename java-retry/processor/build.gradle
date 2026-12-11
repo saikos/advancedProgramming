@@ -1,0 +1,6 @@
+// The processor reads @Retry but must NOT depend on the runtime.
+dependencies {
+    implementation project(':annotations')
+
+    testImplementation 'com.google.testing.compile:compile-testing:0.21.0'
+}
